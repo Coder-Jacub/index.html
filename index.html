@@ -1,0 +1,33 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width" initial-scale="1.0">
+  <title>BOOK MY TICKET</title>
+<style>
+  body{
+    background-image: url("https://lens.usercontent.google.com/banana?agsi=CmdnbG9iYWw6OjAwMDA1NWNmZWM3MDAyNmQ6MDAwMDAwZWI6MTpmMTZjMzRkODQ0MTUzYWE2OjAwMDA1NWNmZWM3MDAyNmQ6MDAwMDA1Nzg1N2MwMzM2ODowMDA2NjI1NzBiNTNlZDZmEAIYASIKaW1hZ2UvanBlZw==");
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+  }
+</style> 
+<style>
+  .center-text{
+    text-align: center;
+  }
+</style>   
+</head>
+<body>
+  <h1 class="center-text" style="color: aquamarine;">TICKET COUNTER</h1>
+<form action="ticket.html" onsubmit="localStorage.setItem(this[0].value, this[1].value)">
+  <div class="center-text">
+  <label for="username" style="color: aquamarine;">username:</label><br>
+  <input type="text" id="username" placeholder="ENTER YOUR NAME" required><br><br>
+  <label for="password" style="color: aquamarine;">password:</label><br>
+  <input type="password" id="password" placeholder="ENTER YOUR PASSWORD" required><br><br>
+  <button type="submit">BOOK TICKET</button>
+</form>
+</div>
+</body>
+</html>
